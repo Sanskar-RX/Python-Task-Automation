@@ -1,4 +1,4 @@
-# JPG File Organizer — Task 3
+# JPG File Organizer 
 
 A beginner-friendly Python automation script that moves `.jpg` and `.jpeg`
 files from a source folder into a destination folder.
