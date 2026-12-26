@@ -1,4 +1,4 @@
-"""Task 3: Move JPG/JPEG files from one folder to another."""
+"""Task: Move JPG/JPEG files from one folder to another."""
 import os
 import shutil
 
